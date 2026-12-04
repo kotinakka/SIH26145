@@ -2,5 +2,4 @@
 __pycache__/
 *.pyc
 .vscode/
-ml/*.joblib
-ml/traffic_dataset.csv
+*.db
